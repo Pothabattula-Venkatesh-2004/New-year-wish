@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>✨ Happy New Year ✨</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <div class="progress">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+
+  <!-- Screen 1 -->
+  <section class="screen active" id="s1">
+    <h1 class="glow">🎆 Welcome 🎆</h1>
+    <p>Something special is waiting for you ✨</p>
+    <button onclick="go(2)">Next ➡️</button>
+    <div class="watermark">© Venkatesh-(OGGY) IG-venkat_venkat_220</div>
+  </section>
+
+<!-- Screen 2 -->
+<section class="screen" id="s2">
+  <h1 class="glow">✨ Your Name ✨</h1>
+
+  <input id="nameInput" placeholder="Enter your name" oninput="validateName()">
+
+  <p id="errorMsg"></p>
+
+  <button id="nextBtn" onclick="go(3)" disabled>Reveal 🎉</button>
+  <div class="watermark">© Venkatesh-(OGGY) IG-venkat_venkat_220</div>
+</section>
+
+<!-- Screen 3 -->
+<section class="screen" id="s3">
+  <h1 class="glow">🎉 Happy New Year 🎉</h1>
+
+  <p id="wishText"></p>
+
+  <button onclick="share()">📤 Share</button>
+
+  <!-- ✅ ADD THIS BUTTON -->
+  <button onclick="openWishForm()">🎁 Wish Me</button>
+
+  <div class="watermark">© Venkatesh-(OGGY) IG-venkat_venkat_220</div>
+</section>
+<!-- Wish Me Form Popup -->
+<div id="wishForm" class="wish-form">
+  <div class="form-box">
+    <h2>✨ Send Your Wishes ✨</h2>
+
+    <input type="text" id="userName" placeholder="Your Name">
+    <input type="text" id="userWish" placeholder="Your Wishes">
+
+    <button onclick="sendWish()">Send Wish 🎉</button>
+    <button class="secondary" onclick="closeWishForm()">Close ❌</button>
+  </div>
+</div>
+
+
+  <script src="script.js"></script>
+  
+
+</body>
+</html>
